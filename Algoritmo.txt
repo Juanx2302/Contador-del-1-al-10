@@ -1,0 +1,25 @@
+
+Problema: "El usuario ingresa un número N. El programa debe imprimir la tabla de multiplicar de ese número del 1 al 10."
+
+Algoritmo: 
+1. Pedirle al usuario que ingrese su nombre.
+2. Pedirle al usuario que ingrese un número N.
+3. Recorrer los números del 1 al 10.
+4. En cada iteración: multiplicar N por el número actual. 
+5. Mostrar el resultado de la multiplicación en formato de tabla.
+
+Pseudocódigo:
+Inicio de programa
+    # 1. Pedirle al usuario que ingrese su nombre
+        Mostrar mensaje: "Por favor, ingrese su nombre"
+        Leer el dato ingresado y asignarlo a la variable nombre_usuario
+    # 2. Pedirle al usuario que ingrese un número
+        Mostrar mensaje: "Por favor ", nombre_usuario, ", ingrese un número"
+        Leer el dato ingresado y asignarlo a la variable numero_ingresado
+    # 3. Recorrer los números del 1 al 10
+        PARA contador desde 1 hasta 10 HACER
+            resultado ← numero_ingresado * contador
+            Mostrar mensaje: numero_ingresado, " x ", contador, " = ", resultado
+        FIN PARA
+        Mostrar mensaje: ""Gracias por quedarte hasta el nombre_usuario, espero que te hayas divertido con el programa. En otro momento haremos uso del numero_usuario_2 Hasta la próxima!"
+        
